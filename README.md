@@ -133,5 +133,6 @@ I plan to add more over time.
 1. The C Programming Language by Kernighan and Ritchie
 
 ## Research Publications
-1. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems by R.L. Rivest, A. Shamir, and L. Adleman
-2. Quicksort by C.A.R. Hoare
+1. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (1978) by R.L. Rivest, A. Shamir, and L. Adleman
+2. The MD5 Message-Digest Algorithm (1992) by R.L. Rivest
+3. Quicksort (1962) by C.A.R. Hoare
