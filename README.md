@@ -131,6 +131,7 @@ I plan to add more over time.
 ## Computer Science
 
 1. The C Programming Language by Kernighan and Ritchie
+2. Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein
 
 ## Research Publications
 1. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (1978) by R.L. Rivest, A. Shamir, and L. Adleman
