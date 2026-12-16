@@ -1,4 +1,6 @@
-# books
+# Books
+
+## Introduction
 
 I thought I would create a list of my favorite books.
 
