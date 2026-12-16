@@ -12,7 +12,7 @@ It includes some of my favorite books, but not all of my favorite books.
 
 I plan to add more over time.
 
-## Novels
+## Novels and short stories
 
 1. The Lord of the Rings by J.R.R. Tolkien
 2. The Hobbit by J.R.R. Tolkien
@@ -32,6 +32,8 @@ I plan to add more over time.
 16. The Call of the Wild by Jack London
 17. The Portrait of a Lady by Henry James
 18. The Sound and the Fury by William Faulkner
+19. The Catcher in the Rye by J.D. Salinger
+20. Nine Stories by J.D. Salinger
 
 ## Religion and philosophy
 
