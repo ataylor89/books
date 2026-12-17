@@ -14,7 +14,7 @@ It includes some of my favorite books, but not all of my favorite books.
 
 I plan to add more over time.
 
-## Novels and short stories
+## Novels, short stories, and essays
 
 1. The Lord of the Rings by J.R.R. Tolkien
 2. The Hobbit by J.R.R. Tolkien
@@ -36,6 +36,9 @@ I plan to add more over time.
 18. The Sound and the Fury by William Faulkner
 19. The Catcher in the Rye by J.D. Salinger
 20. Nine Stories by J.D. Salinger
+21. Franny and Zooey by J.D. Salinger
+22. Raise High the Roof Beam, Carpenters and Seymour: An Introduction
+23. Mere Christianity by C.S. Lewis
 
 ## Religion and philosophy
 
