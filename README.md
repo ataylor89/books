@@ -39,6 +39,7 @@ I plan to add more over time.
 21. Franny and Zooey by J.D. Salinger
 22. Raise High the Roof Beam, Carpenters and Seymour: An Introduction
 23. Mere Christianity by C.S. Lewis
+24. A Passage to India by E.M. Forster
 
 ## Religion and philosophy
 
