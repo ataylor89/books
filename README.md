@@ -40,6 +40,7 @@ I plan to add more over time.
 22. Raise High the Roof Beam, Carpenters and Seymour: An Introduction
 23. Mere Christianity by C.S. Lewis
 24. A Passage to India by E.M. Forster
+25. The Canterbury Tales by Geoffrey Chaucer
 
 ## Religion and philosophy
 
