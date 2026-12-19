@@ -24,23 +24,24 @@ I plan to add more over time.
 6. The Great Gatsby by F. Scott Fitzgerald
 7. Anna Karenina by Leo Tolstoy
 8. War and Peace by Leo Tolstoy
-9. Temeraire by Naomi Novik
-10. Redwall by Brian Jacques
-11. Ender's Game by Orson Scott Card
-12. David Copperfield by Charles Dickens
-13. A Portrait of the Artist as a Young Man by James Joyce
-14. Jane Eyre by Charlotte Bronte
-15. White Fang by Jack London
-16. The Call of the Wild by Jack London
-17. The Portrait of a Lady by Henry James
-18. The Sound and the Fury by William Faulkner
-19. The Catcher in the Rye by J.D. Salinger
-20. Nine Stories by J.D. Salinger
-21. Franny and Zooey by J.D. Salinger
-22. Raise High the Roof Beam, Carpenters and Seymour: An Introduction
-23. Mere Christianity by C.S. Lewis
-24. A Passage to India by E.M. Forster
-25. The Canterbury Tales by Geoffrey Chaucer
+9. Family Happiness by Leo Tolstoy
+10. Temeraire by Naomi Novik
+11. Redwall by Brian Jacques
+12. Ender's Game by Orson Scott Card
+13. David Copperfield by Charles Dickens
+14. A Portrait of the Artist as a Young Man by James Joyce
+15. Jane Eyre by Charlotte Bronte
+16. White Fang by Jack London
+17. The Call of the Wild by Jack London
+18. The Portrait of a Lady by Henry James
+19. The Sound and the Fury by William Faulkner
+20. The Catcher in the Rye by J.D. Salinger
+21. Nine Stories by J.D. Salinger
+22. Franny and Zooey by J.D. Salinger
+23. Raise High the Roof Beam, Carpenters and Seymour: An Introduction
+24. Mere Christianity by C.S. Lewis
+25. A Passage to India by E.M. Forster
+26. The Canterbury Tales by Geoffrey Chaucer
 
 ## Religion and philosophy
 
