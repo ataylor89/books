@@ -42,6 +42,7 @@ I plan to add more over time.
 24. Mere Christianity by C.S. Lewis
 25. A Passage to India by E.M. Forster
 26. The Canterbury Tales by Geoffrey Chaucer
+27. Heart of Darkness by Joseph Conrad
 
 ## Religion and philosophy
 
